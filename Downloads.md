@@ -1,0 +1,1 @@
+This page will contain Firefox (Desktop) builds with Web Monetization support. I'll add new builds when there are significant changes.
