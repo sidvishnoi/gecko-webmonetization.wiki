@@ -4,7 +4,7 @@
   - When the `href` of first such element is modified, the present monetization endpoint is changed.
   - When a `link[rel=monetization]` element is prepended, it becomes the first tag and the present monetization endpoint is changed.
   - When a `link[rel=monetization]` element is appended, no change.
-  - When no `link[rel=monetization]` is present in the document (all such elements are removed from DOM, or were never present), monetization is stopped.
+  - When all `link[rel=monetization]` are removed from the document, monetization is stopped.
 
 - `document.createElement("link").relList.supports("monetization") // true` 
 
