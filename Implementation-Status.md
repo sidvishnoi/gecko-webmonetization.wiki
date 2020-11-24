@@ -22,7 +22,7 @@
 - `Link` header support
 - Cache control and `crossorigin` attribute support
 - CSP
-- If the tab is changed, it starts its own monetization without stopping monetization for background tabs.
+- If the tab is changed, it starts its own monetization without stopping monetization for background tabs. [IN PROGRESS]
 - Actual monetization and communication of relevant events
 
 ## Known issues/edge cases:
