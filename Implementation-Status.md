@@ -21,6 +21,7 @@
 - Monetization link tags in iframes
 - `Link` header support
 - Cache control and `crossorigin` attribute support
+- CSP
 - If the tab is changed, it starts its own monetization without stopping monetization for background tabs.
 - Actual monetization and communication of relevant events
 
