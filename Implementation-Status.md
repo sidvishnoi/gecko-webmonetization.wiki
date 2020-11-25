@@ -7,7 +7,7 @@
   - When all `link[rel=monetization]` are removed from the document, monetization is stopped.
 
 - `document.createElement("link").relList.supports("monetization") // true` 
-
+- Only visible tab is monetized.
 - The present implementation for "monetization start" and "monetization stop" is essentially "fetch and log details":
   - Log the current `link[rel=monetization].href` (Payment URL)
   - Fetch the details at Payment URL with correct HTTP headers.
@@ -18,11 +18,10 @@
 
 # Not supported
 
-- Monetization link tags in iframes
-- `Link` header support
+- Monetization link tags in iframes [IN DISCUSSION]
+- `Link` header support [NOT PLANNED]
 - Cache control and `crossorigin` attribute support
 - CSP
-- If the tab is changed, it starts its own monetization without stopping monetization for background tabs. [IN PROGRESS]
 - Actual monetization and communication of relevant events
 
 ## Known issues/edge cases:
