@@ -20,8 +20,8 @@
 
 - Monetization link tags in iframes [IN DISCUSSION]
 - `Link` header support [NOT PLANNED]
-- Cache control and `crossorigin` attribute support
-- CSP
+- Cache control and `crossorigin` attribute support [TODO]
+- CSP [IN DISCUSSION, TODO]
 - Actual monetization and communication of relevant events
 
 ## Known issues/edge cases:
