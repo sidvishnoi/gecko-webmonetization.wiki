@@ -10,7 +10,7 @@
 - Only visible tab is monetized.
 - The present implementation for "monetization start" and "monetization stop" is essentially "fetch and log details":
   - Log the current `link[rel=monetization].href` (Payment URL)
-  - Fetch the details at Payment URL with correct HTTP headers.
+  - Fetch the details at Payment URL with correct HTTP headers (referrer, cache-control, accept).
   - Validate the response:
     - ensure correct mime-type and it can be parsed at JSON
     - ensure [required fields](https://interledger.org/rfcs/0009-simple-payment-setup-protocol/#response-body) are present
@@ -20,7 +20,7 @@
 
 - Monetization link tags in iframes [IN DISCUSSION]
 - `Link` header support [NOT PLANNED]
-- Cache control and `crossorigin` attribute support [TODO]
+- `crossorigin` attribute support as per spec [TODO]
 - CSP [IN DISCUSSION, TODO]
 - Actual monetization and communication of relevant events
 
