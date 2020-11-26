@@ -19,9 +19,9 @@
 
 # Not supported
 
-- Monetization link tags in iframes [IN DISCUSSION]
+- Monetization link tags in iframes [TODO, IN DISCUSSION: [Feature Policy](https://github.com/WICG/webmonetization/issues/28), [Multiple tags/streams](https://github.com/WICG/webmonetization/issues/41)]
 - `Link` header support [NOT PLANNED]
-- CSP [IN DISCUSSION, TODO]
+- CSP [[IN DISCUSSION](https://github.com/WICG/webmonetization/issues/29)]
 - Actual monetization and communication of relevant events
 
 ## Known issues/edge cases:
