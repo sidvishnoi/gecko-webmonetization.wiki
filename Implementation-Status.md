@@ -26,3 +26,4 @@
 ## Known issues/edge cases:
 
 - Changing the `rel` attribute value from `monetization` to something else has no effect (the converse is supported).
+- Need to fix a memory leak when a tab is closed.
