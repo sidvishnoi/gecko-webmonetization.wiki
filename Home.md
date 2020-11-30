@@ -1,5 +1,8 @@
 Welcome to the gecko-webmonetization wiki!
 
-In this repo, I'm prototyping with the [Web Monetization](https://webmonetization.org/) proposal in Mozilla Firefox. Work is being done in [`webmonetization`](https://github.com/sidvishnoi/gecko-webmonetization/compare/webmonetization) branch.
+In this repo, I'm prototyping with the [Web Monetization](https://webmonetization.org/) proposal in Mozilla Firefox.
+
+- Development branch: [`webmonetization-dev`](https://github.com/sidvishnoi/gecko-webmonetization/compare/webmonetization-dev)
+- Release branch: [`webmonetization`](https://github.com/sidvishnoi/gecko-webmonetization/compare/webmonetization)
 
 Please read this introductory blog post for details: https://community.webmonetization.org/wmfirefox/hello-from-the-browser-side-14g8
