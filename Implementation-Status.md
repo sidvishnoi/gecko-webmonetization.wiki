@@ -12,7 +12,6 @@
   - Log the current `link[rel=monetization].href` (Payment URL)
   - Fetch the details at Payment URL with correct HTTP headers (referrer, cache-control, accept) and ensure CORS is respected.
   - Validate the response:
-
     - ensure correct mime-type and it can be parsed at JSON
     - ensure [required fields](https://interledger.org/rfcs/0009-simple-payment-setup-protocol/#response-body) are present
   - Log the required field values (or, errors, if any) to JS console.
