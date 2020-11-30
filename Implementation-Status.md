@@ -7,6 +7,7 @@
   - When all `link[rel=monetization]` are removed from the document, monetization is stopped.
 
 - `document.createElement("link").relList.supports("monetization") // true` 
+- `monetization-src` CSP directive.
 - Only visible tab is monetized.
 - The present implementation for "monetization start" and "monetization stop" is essentially "fetch and log details":
   - Log the current `link[rel=monetization].href` (Payment URL)
@@ -18,7 +19,6 @@
 
 # Not supported
 
-- CSP [TODO, [IN DISCUSSION](https://github.com/WICG/webmonetization/issues/29)]
 - Monetization link tags in iframes [TODO, IN DISCUSSION: [Feature Policy](https://github.com/WICG/webmonetization/issues/28), [Multiple tags/streams](https://github.com/WICG/webmonetization/issues/41)]
 - Actual monetization and communication of relevant events
 - `Link` header support [NOT PLANNED]
