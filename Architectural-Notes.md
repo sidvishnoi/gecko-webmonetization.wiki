@@ -1,0 +1,2 @@
+- https://github.com/sidvishnoi/gecko-webmonetization/issues/3
+- https://github.com/sidvishnoi/gecko-webmonetization/issues/4
